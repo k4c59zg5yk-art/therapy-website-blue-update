@@ -1,0 +1,39 @@
+.approach-card {
+  text-align: center;
+  padding: 0 28px;
+}
+
+.approach-card-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sage-dark);
+}
+
+.approach-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 10px;
+}
+
+.approach-card p {
+  font-size: 0.92rem;
+  margin-bottom: 22px;
+  min-height: 3.4em;
+}
+
+.approach-card-btn {
+  font-size: 0.85rem;
+  padding: 10px 22px;
+}
+
+@media (max-width: 640px) {
+  .approach-card {
+    padding: 0 8px;
+  }
+  .approach-card p {
+    min-height: 0;
+  }
+}

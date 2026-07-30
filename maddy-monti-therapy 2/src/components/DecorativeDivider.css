@@ -1,0 +1,17 @@
+.decorative-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 22px 0 26px;
+}
+
+.decorative-divider.align-center {
+  justify-content: center;
+}
+
+.divider-line {
+  display: block;
+  width: 34px;
+  height: 1px;
+  background: var(--divider);
+}

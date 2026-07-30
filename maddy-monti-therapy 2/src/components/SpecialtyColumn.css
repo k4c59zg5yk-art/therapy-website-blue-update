@@ -1,0 +1,41 @@
+.specialty-column {
+  text-align: center;
+  padding: 0 20px;
+}
+
+.specialty-column-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gray-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sage-dark);
+  margin: 0 auto 18px;
+}
+
+.specialty-column h3 {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+
+.specialty-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.specialty-list li {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .specialty-column {
+    padding: 0;
+  }
+}

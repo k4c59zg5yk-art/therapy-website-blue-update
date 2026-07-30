@@ -1,0 +1,33 @@
+.eucalyptus-accent {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.eucalyptus-accent.corner-top-left {
+  top: 0;
+  left: 0;
+}
+
+.eucalyptus-accent.corner-top-right {
+  top: 0;
+  right: 0;
+}
+
+.eucalyptus-accent.corner-bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.eucalyptus-accent.corner-bottom-right {
+  bottom: 0;
+  right: 0;
+}
+
+@media (max-width: 640px) {
+  .eucalyptus-accent {
+    transform-origin: inherit;
+    width: 100px !important;
+    height: 100px !important;
+  }
+}

@@ -1,0 +1,72 @@
+.about-bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.4fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.about-portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  position: sticky;
+  top: 100px;
+}
+
+.about-bio-text p {
+  font-size: 0.98rem;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 28px;
+}
+
+.value-card {
+  text-align: center;
+}
+
+.value-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--warm-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sage-dark);
+  margin: 0 auto 16px;
+}
+
+.value-card h3 {
+  font-size: 1.02rem;
+  margin-bottom: 8px;
+}
+
+.value-card p {
+  font-size: 0.86rem;
+}
+
+@media (max-width: 1024px) {
+  .about-bio-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-portrait {
+    max-width: 340px;
+  }
+  .about-portrait img {
+    position: static;
+  }
+  .values-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

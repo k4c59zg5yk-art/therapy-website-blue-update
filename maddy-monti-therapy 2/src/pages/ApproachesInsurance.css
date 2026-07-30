@@ -1,0 +1,31 @@
+.approach-rows {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.insurance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.insurance-text h2 {
+  margin-bottom: 14px;
+}
+
+.insurance-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+@media (max-width: 900px) {
+  .insurance-grid {
+    grid-template-columns: 1fr;
+  }
+  .insurance-image {
+    order: -1;
+  }
+}
